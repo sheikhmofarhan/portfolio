@@ -29,7 +29,9 @@ const config = {
   // hero line; reused as Person.description + llms.txt summary
   tagline: "Aspiring AI Engineer",
   email: "farhansheikh007yt@gmail.com",
-  site: new URL(process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? "https://" + process.env.VERCEL_PROJECT_PRODUCTION_URL : "http://localhost:3000")).origin,
+  site: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://farhansheikh-portfolio.vercel.app/"
+  ).origin,
   resumePath: process.env.NEXT_PUBLIC_RESUME_PATH,
   social: {
     linkedin: "https://www.linkedin.com/in/farhan-sheikh-749649377/",

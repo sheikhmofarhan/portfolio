@@ -59,7 +59,7 @@
 
     | Variable | Required | Description |
     |---|---|---|
-    | `NEXT_PUBLIC_SITE_URL` | No | Public origin for metadata and sitemap links. Defaults to `http://localhost:3000`. |
+    | `NEXT_PUBLIC_SITE_URL` | No | Public origin for portfolio links, metadata and sitemap. Defaults to `https://farhansheikh-portfolio.vercel.app/`. |
     | `NEXT_PUBLIC_WS_URL` | No | Socket.IO server URL for Zombie Survival, shared keyboard counts and live cursors |
 
 
@@ -93,7 +93,7 @@ Files under `public/assets` can be replaced at the same URL and cache for one ho
 
 ## 🎨 Make It Your Own
 
-The hero, contact links and metadata use [`src/data/config.ts`](src/data/config.ts). To enable the Resume button and viewer, add `public/Farhan_Sheikh_Resume.pdf` and restart the development server or rebuild.
+The hero, contact links and metadata use [`src/data/config.ts`](src/data/config.ts). The Resume button opens the viewer and download for [`public/Farhan_Sheikh_Resume.pdf`](public/Farhan_Sheikh_Resume.pdf).
 
 Portfolio content lives in these files.
 
@@ -137,7 +137,7 @@ The original backend is private. Leave `NEXT_PUBLIC_WS_URL` unset until an autho
 
 ## 🚀 Deployment
 
-When deployment is approved, set the final public origin in `NEXT_PUBLIC_SITE_URL` for canonical links and social previews.
+The [live portfolio](https://farhansheikh-portfolio.vercel.app/) is hosted on Vercel. Set `NEXT_PUBLIC_SITE_URL` only to override the public origin.
 
 ---
 

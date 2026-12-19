@@ -2,6 +2,7 @@ import SlideShow from "@/components/slide-show";
 import { Button } from "@/components/ui/button";
 import { ResponsiveDialogDescription } from "@/components/ui/responsive-dialog";
 import { TypographyP } from "@/components/ui/typography";
+import { config } from "@/data/config";
 import { ArrowLeftRight, ArrowUpRight, Database } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -161,6 +162,8 @@ const projects: Project[] = [
         ],
       },
     ],
+    github: "https://github.com/sheikhmofarhan/portfolio",
+    live: `${config.site}/`,
   },
   {
     id: "living-plant",
@@ -168,7 +171,7 @@ const projects: Project[] = [
     category: "IoT",
     summary: "Collaborative plant health monitoring",
     description:
-      "An ESP32 streams soil moisture, water level, temperature and humidity readings to an interactive 3D dashboard. Automated alerts flag dry soil and low water levels. The preview uses the project’s sensor simulator.",
+      "In this collaborative academic IoT project, an ESP32 streams soil moisture, water level, temperature and humidity readings to an interactive 3D dashboard. Automated alerts flag dry soil and low water levels. The preview uses the project’s sensor simulator.",
     src: `${BASE_PATH}/living-plant/dashboard.png`,
     screenshots: ["dashboard.png"],
     skills: [
@@ -188,7 +191,7 @@ const projects: Project[] = [
         ],
       },
     ],
-    github: "https://github.com/SAHAL-gpp-hub/living-plant",
+    github: "https://github.com/sheikhmofarhan/living-plant",
   },
 ];
 
